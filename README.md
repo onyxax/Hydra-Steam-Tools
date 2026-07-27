@@ -58,4 +58,4 @@ HydraSteamTools is a lightweight, high-performance desktop application designed 
 
 1. Download the latest installer:
    ```bash
-   [https://cdn.onyxaxdb.xyz/HydraSteamTools/HydraSteamTools-v2.8.6-Setup.exe](https://cdn.onyxaxdb.xyz/HydraSteamTools/HydraSteamTools-v2.8.6-Setup.exe)
+   https://cdn.onyxaxdb.xyz/HydraSteamTools/HydraSteamTools-v2.8.6-Setup.exe
