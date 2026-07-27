@@ -9,13 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://cdn.onyxaxdb.xyz/HydraSteamTools/HydraSteamTools-v2.8.5-Setup.exe">
-    <img src="https://img.shields.io/badge/Download-v2.8.5-7c9a82?style=for-the-badge&logo=windows&logoColor=white" alt="Download">
-  </a>
+  <a href="https://cdn.onyxaxdb.xyz/HydraSteamTools/HydraSteamTools-v2.8.6-Setup.exe"><img src="https://img.shields.io/badge/Download-v2.8.6-7c9a82?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Platform">
-  <a href="https://discord.gg/3YZmrZUP8e">
-    <img src="https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
-  </a>
+  <a href="https://discord.gg/3YZmrZUP8e"><img src="https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
 ---
@@ -62,24 +58,4 @@ HydraSteamTools is a lightweight, high-performance desktop application designed 
 
 1. Download the latest installer:
    ```bash
-   https://cdn.onyxaxdb.xyz/HydraSteamTools/HydraSteamTools-v2.8.5-Setup.exe
-   ```
-2. Run the installer and follow the setup wizard.
-3. The application will automatically create desktop and Start Menu shortcuts.
-
-> [!IMPORTANT]
-> **Requirements:** Windows 10/11 (x64) with the Steam client installed.
-
----
-
-## Disclaimer
-
-HydraSteamTools is an independent third-party application. It is **not** affiliated with, authorized, maintained, sponsored, or endorsed by Valve Corporation, Steam, or any of their affiliates or partners. Use at your own discretion.
-
----
-
-## Support & Community
-
-*   **Bug Reports & Feedback:** Open an issue on our [GitHub Issues](https://github.com/AMienxxxxxxxxxx/Hydra-Steam-Tools/issues) page.
-*   **Discord Community:** Join our [Discord Server](https://discord.gg/3YZmrZUP8e) for updates and discussion.
-*   **Developer:** Developed by [Onyxax](https://guns.lol/onyxax).
+   [https://cdn.onyxaxdb.xyz/HydraSteamTools/HydraSteamTools-v2.8.6-Setup.exe](https://cdn.onyxaxdb.xyz/HydraSteamTools/HydraSteamTools-v2.8.6-Setup.exe)
