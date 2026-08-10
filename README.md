@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://cdn.onyxaxdb.xyz/HydraSteamTools/HydraSteamTools-v2.8.6-Setup.exe"><img src="https://img.shields.io/badge/Download-v2.8.6-7c9a82?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a>
+  <a href="https://cdn.onyxaxdb.xyz/HydraSteamTools/HydraSteamTools-v2.9.1-Setup.exe"><img src="https://img.shields.io/badge/Download-v2.9.1-7c9a82?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Platform">
   <a href="https://discord.gg/3YZmrZUP8e"><img src="https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
@@ -58,4 +58,4 @@ HydraSteamTools is a lightweight, high-performance desktop application designed 
 
 1. Download the latest installer:
    ```bash
-   https://cdn.onyxaxdb.xyz/HydraSteamTools/HydraSteamTools-v2.8.6-Setup.exe
+   https://cdn.onyxaxdb.xyz/HydraSteamTools/HydraSteamTools-v2.9.1-Setup.exe
