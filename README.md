@@ -9,11 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/onyxax/Hydra-Steam-Tools/releases/download/v3.0.1/HydraSteamTools-v3.0.1-Setup.exe"><img src="https://img.shields.io/badge/Download-v3.0.1-7c9a82?style=for-the-badge&logo=windows&logoColor=white" alt="Download v3.0.1"></a>
-  <a href="https://hydra-steam-tools.vercel.app"><img src="https://img.shields.io/badge/Website-hydra--steam--tools.vercel.app-5865F2?style=for-the-badge&logo=vercel&logoColor=white" alt="Official website"></a>
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Platform Windows 10/11">
-  <a href="https://discord.gg/ph5Kvyeav"><img src="https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join our Discord"></a>
-  <img src="https://img.shields.io/github/license/onyxax/Hydra-Steam-Tools?style=for-the-badge" alt="License">
+  <a href="https://github.com/onyxax/Hydra-Steam-Tools/releases/download/v3.0.1/HydraSteamTools-v3.0.1-Setup.exe"><img src="https://img.shields.io/badge/Download-v3.0.1-7c9a82?style=flat-square&logo=windows&logoColor=white" alt="Download v3.0.1"></a>
+  <a href="https://hydra-steam-tools.vercel.app"><img src="https://img.shields.io/badge/Website-hydra--steam--tools.vercel.app-21262d?style=flat-square&logo=vercel&logoColor=white" alt="Official website"></a>
+  <a href="https://discord.gg/ph5Kvyeav"><img src="https://img.shields.io/badge/Discord-Join%20Server-21262d?style=flat-square&logo=discord&logoColor=white" alt="Join our Discord"></a>
 </p>
 
 ---
