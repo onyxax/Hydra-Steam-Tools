@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://hydra-steam-tools.vercel.app/favicon.ico" width="80" alt="Hydra Steam Tools logo">
+  <img src="resources/hero-icon.png" width="80" alt="Hydra Steam Tools logo">
 </p>
 
 <h1 align="center">Hydra Steam Tools</h1>
