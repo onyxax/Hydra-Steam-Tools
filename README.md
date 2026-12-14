@@ -61,15 +61,16 @@
 
 <table>
   <tr>
-    <td align="center"><strong>Main Dashboard</strong><br><img src="https://hydra-steam-tools.vercel.app/images/Home.png" alt="Main Dashboard"></td>
-    <td align="center"><strong>Game Fixes</strong><br><img src="https://hydra-steam-tools.vercel.app/images/Fixes.png" alt="Game Fixes"></td>
+    <td align="center"><strong>Home</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/home-dark.png"><img alt="Home" src="screenshots/home-light.png"></picture></td>
+    <td align="center"><strong>Library</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/library-dark.png"><img alt="Library" src="screenshots/library-light.png"></picture></td>
   </tr>
   <tr>
-    <td align="center"><strong>Favorites Manager</strong><br><img src="https://hydra-steam-tools.vercel.app/images/Fav.png" alt="Favorites Manager"></td>
-    <td align="center"><strong>Settings</strong><br><img src="https://hydra-steam-tools.vercel.app/images/Setting.png" alt="Settings"></td>
+    <td align="center"><strong>Fixes</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/fixes-dark.png"><img alt="Fixes" src="screenshots/fixes-light.png"></picture></td>
+    <td align="center"><strong>Favorites</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/favorites-dark.png"><img alt="Favorites" src="screenshots/favorites-light.png"></picture></td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><strong>About</strong><br><img src="https://hydra-steam-tools.vercel.app/images/About.png" alt="About"></td>
+    <td align="center"><strong>Settings</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/settings-dark.png"><img alt="Settings" src="screenshots/settings-light.png"></picture></td>
+    <td align="center"><strong>About</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/about-dark.png"><img alt="About" src="screenshots/about-light.png"></picture></td>
   </tr>
 </table>
 
