@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/onyxax/Hydra-Steam-Tools/releases/download/v3.0.1/HydraSteamTools-v3.0.1-Setup.exe"><img src="https://img.shields.io/badge/Download-v3.0.1-7c9a82?style=for-the-badge&logo=windows&logoColor=white" alt="Download v3.0.1"></a>
-  <a href="https://github.com/onyxax/Hydra-Steam-Tools/releases/latest"><img src="https://img.shields.io/github/v/release/onyxax/Hydra-Steam-Tools?style=for-the-badge&logo=github" alt="Latest release"></a>
+  <a href="https://hydra-steam-tools.vercel.app"><img src="https://img.shields.io/badge/Website-hydra--steam--tools.vercel.app-5865F2?style=for-the-badge&logo=vercel&logoColor=white" alt="Official website"></a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Platform Windows 10/11">
   <a href="https://discord.gg/3YZmrZUP8e"><img src="https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join our Discord"></a>
   <img src="https://img.shields.io/github/license/onyxax/Hydra-Steam-Tools?style=for-the-badge" alt="License">
@@ -20,10 +20,12 @@
 
 ## Download
 
-| File | Link |
-| --- | --- |
-| HydraSteamTools-v3.0.1-Setup.exe | [Download from GitHub Releases](https://github.com/onyxax/Hydra-Steam-Tools/releases/download/v3.0.1/HydraSteamTools-v3.0.1-Setup.exe) |
-| Mirror (same installer) | [Download from CDN](https://cdn.onyxaxdb.xyz/HydraSteamTools/HydraSteamTools-v3.0.1-Setup.exe) |
+Get the latest version from either official source:
+
+| Source | What you get | Get it |
+| --- | --- | --- |
+| **Official website** | Features, screenshots, and the latest installer in one place | [Visit hydra-steam-tools.vercel.app](https://hydra-steam-tools.vercel.app) |
+| **GitHub Release v3.0.1** | Installer attached to the release, with full release notes | [Open the release page](https://github.com/onyxax/Hydra-Steam-Tools/releases/tag/v3.0.1) |
 
 ### Requirements
 
